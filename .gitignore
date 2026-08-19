@@ -1,0 +1,6 @@
+# Written by the app at runtime and rebuilt automatically. Not committed.
+.ico_cache.csv
+.panel_cache.csv
+.panel_cache_meta.json
+__pycache__/
+*.pyc
